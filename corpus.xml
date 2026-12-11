@@ -2,12 +2,13 @@
 <teiHeader xmlns="http://www.tei-c.org/ns/1.0">
   <fileDesc>
     <titleStmt>
-      <title>New Drama Corpus</title>
+      <title>Modern Greek Drama Corpus</title>
+      <editor>Stelios Chronopoulos</editor>
     </titleStmt>
     <publicationStmt>
       <publisher>DraCor Project</publisher>
-      <idno>new</idno>
-      <ref type="repo" target="https://github.com/dracor-org/newdracor"/>
+      <idno>ell</idno>
+      <ref type="repo" target="https://github.com/dracor-org/elldracor"/>
       <!--
         The licence is added with the first release: choose it as "license"
         when running the Release workflow (see the README). It must match the

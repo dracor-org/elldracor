@@ -7,12 +7,12 @@
 # or `cffconvert --validate`.
 
 cff-version: 1.2.0
-title: New Drama Corpus (NewDraCor)
+title: Modern Greek Drama Corpus (EllDraCor)
 message: 'If you use this corpus, please cite it as below.'
 type: dataset
 authors:
-  - given-names: Firstname
-    family-names: Lastname
+  - given-names: Stelios
+    family-names: Chronopoulos
     # email: name@example.org
     # affiliation: Institution
     # orcid: 'https://orcid.org/0000-0000-0000-0000'
@@ -23,12 +23,11 @@ authors:
 # The release workflow adds the concept DOI from Zenodo to the identifiers.
 identifiers:
   - type: url
-    value: 'https://github.com/dracor-org/newdracor'
+    value: 'https://github.com/dracor-org/elldracor'
 # repository-code: 'https://github.com/dracor-org/newdracor'
 url: 'https://dracor.org/new'
 abstract: >-
-  Describe your corpus in a few sentences. Explore the corpus
-  in the DraCor frontend: https://dracor.org/new
+  Describe your corpus in a few sentences.
 keywords:
   - Plays
   - Text Encoding Initiative
