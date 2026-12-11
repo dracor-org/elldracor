@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>New Drama Corpus</title>
+    </titleStmt>
+    <publicationStmt>
+      <publisher>DraCor Project</publisher>
+      <idno>new</idno>
+      <ref type="repo" target="https://github.com/dracor-org/newdracor"/>
+      <!--
+        The licence is added with the first release: choose it as "license"
+        when running the Release workflow (see the README). It must match the
+        licence of the plays and their sources. If none of the licences
+        offered there fits, add the licence here by hand (see the README).
+      -->
+    </publicationStmt>
+    <sourceDesc>
+      <p>See source information in individual TEI files.</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <projectDesc>
+      <p>
+        Describe your corpus in a few sentences.
+      </p>
+    </projectDesc>
+  </encodingDesc>
+  <revisionDesc>
+    <change when="yyyy-mm-dd" status="proposed"/>
+  </revisionDesc>
+</teiHeader>
